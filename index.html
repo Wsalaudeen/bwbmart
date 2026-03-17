@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HomeGlam — Beauty services at your doorstep</title>
+    <meta
+      name="description"
+      content="Skip the Salon. Book trusted beauty professionals to your doorstep. Hair, manicure, and pedicure in the comfort of your home."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#" aria-label="HomeGlam home">
+          <span class="brand-mark" aria-hidden="true">HG</span>
+          <span class="brand-name">HomeGlam</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <a href="#services">Services</a>
+          <a href="#how">How it works</a>
+          <a href="#pros">For professionals</a>
+        </nav>
+
+        <div class="header-cta">
+          <a class="button button-ghost" href="#pros">Sign Up as a Professional</a>
+          <a class="button button-primary" href="#signup">Sign Up</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="pill">Lagos • Home beauty, done right</p>
+            <h1>Skip the Salon. Book trusted beauty professionals to your doorstep.</h1>
+            <p class="subtext">
+              Your self-care just got easier—book trusted beauty services in the comfort of your home.
+            </p>
+
+            <div class="hero-actions" id="signup" aria-label="Primary actions">
+              <a class="button button-primary" href="#get-started">Sign Up</a>
+              <a class="button button-ghost" href="#pros">Sign Up as a Professional</a>
+            </div>
+
+            <div class="trust">
+              <div class="trust-item">
+                <span class="trust-kicker">Book in minutes</span>
+                <span class="trust-text">Pick a time, service, and trusted pro.</span>
+              </div>
+              <div class="trust-item">
+                <span class="trust-kicker">Verified professionals</span>
+                <span class="trust-text">Profiles, reviews, and clear pricing.</span>
+              </div>
+              <div class="trust-item">
+                <span class="trust-kicker">Comfort-first</span>
+                <span class="trust-text">Salon-quality care, right at home.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-label="Illustration: stylist and nail tech providing home services">
+            <div class="visual-card">
+              <svg
+                class="hero-illustration"
+                viewBox="0 0 920 680"
+                role="img"
+                aria-label="A Black hairstylist styling a Black client in her living room while a Black nail technician gives the client a pedicure"
+              >
+                <defs>
+                  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#fff4f7" />
+                    <stop offset="1" stop-color="#fde0ea" />
+                  </linearGradient>
+                  <linearGradient id="rose" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#ff9db7" />
+                    <stop offset="1" stop-color="#ff6f9a" />
+                  </linearGradient>
+                  <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+                    <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#b02c58" flood-opacity=".14" />
+                  </filter>
+                </defs>
+
+                <!-- Background -->
+                <rect x="0" y="0" width="920" height="680" rx="42" fill="url(#bg)" />
+
+                <!-- Window -->
+                <g opacity="0.95">
+                  <rect x="78" y="78" width="250" height="190" rx="24" fill="#ffffff" />
+                  <rect x="96" y="96" width="214" height="154" rx="18" fill="#ffe8f0" />
+                  <path d="M96 168H310" stroke="#ffb7cb" stroke-width="10" stroke-linecap="round" opacity=".6" />
+                  <path d="M203 96V250" stroke="#ffb7cb" stroke-width="10" stroke-linecap="round" opacity=".6" />
+                </g>
+
+                <!-- Shelf + decor -->
+                <g opacity="0.95">
+                  <rect x="560" y="92" width="282" height="16" rx="8" fill="#ffd4e1" />
+                  <rect x="590" y="42" width="58" height="52" rx="14" fill="#ffffff" />
+                  <rect x="666" y="28" width="64" height="66" rx="18" fill="#ffffff" />
+                  <rect x="744" y="52" width="72" height="42" rx="14" fill="#ffffff" />
+                  <path d="M692 52c16-20 42-20 58 0" stroke="url(#rose)" stroke-width="10" stroke-linecap="round" opacity=".75" />
+                </g>
+
+                <!-- Rug -->
+                <g filter="url(#softShadow)">
+                  <path
+                    d="M178 520c40-68 174-120 280-110 116 10 206 52 310 30 62-14 96 32 86 76-18 78-156 138-298 136-176-4-286-44-354-48-92-6-92-38-24-84z"
+                    fill="#ffffff"
+                    opacity="0.92"
+                  />
+                  <path
+                    d="M248 548c34-46 148-84 238-78 98 6 174 38 260 22 52-10 78 22 70 50-14 52-132 96-250 94-148-2-240-28-296-32-74-4-72-26-22-56z"
+                    fill="#ffe0ea"
+                    opacity="0.9"
+                  />
+                </g>
+
+                <!-- Sofa -->
+                <g filter="url(#softShadow)">
+                  <path
+                    d="M310 308c0-36 30-66 66-66h170c36 0 66 30 66 66v42c0 22-18 40-40 40H350c-22 0-40-18-40-40v-42z"
+                    fill="#ffffff"
+                  />
+                  <path
+                    d="M260 360c0-28 22-50 50-50h20v120h-24c-26 0-46-20-46-46v-24z"
+                    fill="#ffffff"
+                  />
+                  <path
+                    d="M660 360c0-28-22-50-50-50h-20v120h24c26 0 46-20 46-46v-24z"
+                    fill="#ffffff"
+                  />
+                  <path
+                    d="M312 410h296c28 0 52 22 52 52v46H260v-46c0-28 24-52 52-52z"
+                    fill="#fff0f5"
+                  />
+                </g>
+
+                <!-- Client (Black woman) -->
+                <g>
+                  <!-- legs -->
+                  <path d="M404 472c10 0 18 8 18 18v64c0 12-10 22-22 22h-28c-12 0-22-10-22-22v-54c0-16 12-28 28-28h26z" fill="#3a2b2a" opacity=".22" />
+                  <path d="M486 472c-10 0-18 8-18 18v64c0 12 10 22 22 22h28c12 0 22-10 22-22v-54c0-16-12-28-28-28h-26z" fill="#3a2b2a" opacity=".22" />
+
+                  <!-- torso -->
+                  <path
+                    d="M384 330c18-40 60-60 96-54 42 6 72 44 72 86v58c0 24-18 42-42 42h-114c-24 0-42-18-42-42v-26c0-28 12-52 30-64z"
+                    fill="#ffe3ee"
+                    stroke="#ffb7cb"
+                    stroke-width="6"
+                    opacity="0.95"
+                  />
+                  <!-- neck -->
+                  <rect x="444" y="268" width="44" height="34" rx="14" fill="#4b2f2a" opacity=".85" />
+                  <!-- head -->
+                  <ellipse cx="466" cy="234" rx="58" ry="62" fill="#4b2f2a" />
+                  <!-- hair -->
+                  <path
+                    d="M412 226c8-50 42-82 94-76 46 6 76 46 68 90-10-16-22-26-36-30-10 26-38 42-70 42-24 0-44-10-56-26z"
+                    fill="#1d1414"
+                  />
+                  <!-- face highlights -->
+                  <path d="M438 246c10 14 28 18 44 10" stroke="#fff2f6" stroke-width="8" stroke-linecap="round" opacity=".22" />
+                  <circle cx="446" cy="236" r="6" fill="#1d1414" opacity=".7" />
+                  <circle cx="486" cy="236" r="6" fill="#1d1414" opacity=".7" />
+                  <path d="M452 258c10 10 22 10 32 0" stroke="#1d1414" stroke-width="6" stroke-linecap="round" opacity=".55" />
+
+                  <!-- feet (for pedicure) -->
+                  <path d="M512 560c34 0 58 12 58 28 0 18-24 26-58 26-34 0-60-8-60-26 0-16 26-28 60-28z" fill="#4b2f2a" opacity=".85" />
+                  <path d="M480 568c10-12 26-18 46-18" stroke="#fff2f6" stroke-width="8" stroke-linecap="round" opacity=".18" />
+                </g>
+
+                <!-- Hairstylist (Black woman) -->
+                <g>
+                  <!-- body -->
+                  <path
+                    d="M310 318c-10-34-2-66 22-88 20-18 48-22 72-10 28 14 44 44 44 78v44c0 20-16 36-36 36h-74c-18 0-32-12-28-28z"
+                    fill="#ffffff"
+                    stroke="#ffd0df"
+                    stroke-width="6"
+                    opacity="0.98"
+                  />
+                  <path d="M366 280c-30 10-52 38-56 72" stroke="#ff8faf" stroke-width="10" stroke-linecap="round" opacity=".55" />
+                  <!-- head -->
+                  <ellipse cx="396" cy="204" rx="48" ry="52" fill="#4b2f2a" />
+                  <path d="M352 206c6-44 40-70 84-60 34 8 54 42 48 76-8-10-18-16-30-18-8 20-28 32-50 32-20 0-38-10-52-30z" fill="#1d1414" />
+                  <!-- arm reaching to hair -->
+                  <path d="M408 292c54-22 86-30 130-34" stroke="#4b2f2a" stroke-width="18" stroke-linecap="round" />
+                  <path d="M530 254c14-4 26-2 34 8" stroke="#4b2f2a" stroke-width="16" stroke-linecap="round" />
+                  <!-- comb -->
+                  <path d="M546 248l44-18" stroke="url(#rose)" stroke-width="10" stroke-linecap="round" />
+                  <path d="M584 230l24 58" stroke="url(#rose)" stroke-width="8" stroke-linecap="round" opacity=".9" />
+                </g>
+
+                <!-- Nail technician (Black woman) -->
+                <g>
+                  <!-- seated -->
+                  <path
+                    d="M616 430c0-34 22-66 56-78 30-10 62 0 82 26 14 18 18 42 12 66l-14 56c-6 24-28 40-52 40h-34c-28 0-50-22-50-50v-60z"
+                    fill="#ffffff"
+                    stroke="#ffd0df"
+                    stroke-width="6"
+                    opacity="0.98"
+                  />
+                  <!-- head -->
+                  <ellipse cx="766" cy="334" rx="44" ry="48" fill="#4b2f2a" />
+                  <path d="M732 332c8-40 36-58 74-50 28 6 44 34 40 60-8-8-16-12-26-14-8 16-24 24-40 24-18 0-34-8-48-20z" fill="#1d1414" />
+                  <!-- arm to foot -->
+                  <path d="M740 420c-46 30-86 62-148 86" stroke="#4b2f2a" stroke-width="18" stroke-linecap="round" opacity=".92" />
+                  <path d="M606 506c-12 6-20 16-24 28" stroke="#4b2f2a" stroke-width="16" stroke-linecap="round" opacity=".92" />
+                  <!-- polish bottle -->
+                  <rect x="578" y="536" width="42" height="52" rx="14" fill="url(#rose)" />
+                  <rect x="588" y="520" width="22" height="22" rx="8" fill="#ffb7cb" />
+                </g>
+
+                <!-- Accent blobs -->
+                <g opacity="0.92">
+                  <path d="M92 410c52-60 120-42 150-6 30 36 10 80-34 96-56 22-144-6-116-90z" fill="#ffd4e1" />
+                  <path d="M768 146c42-40 104-22 124 12 20 34 4 70-30 84-46 18-112-10-94-96z" fill="#ffd4e1" />
+                </g>
+              </svg>
+
+              <div class="visual-badge" aria-hidden="true">
+                <span class="dot"></span>
+                Verified pros • Home visits
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="services">
+        <div class="container">
+          <div class="section-head">
+            <h2>Beauty services, without the commute</h2>
+            <p>Hair, manicure, and pedicure—book trusted professionals who come to you.</p>
+          </div>
+
+          <div class="cards">
+            <article class="card">
+              <h3>Hair</h3>
+              <p>Protective styling, blowouts, and touch-ups—done in your living room.</p>
+              <ul class="list">
+                <li>Transparent pricing</li>
+                <li>Reviews & profiles</li>
+                <li>Schedule that fits your day</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Manicure</h3>
+              <p>Clean, polished, and professional—your nails, your vibe.</p>
+              <ul class="list">
+                <li>Hygiene-first tools</li>
+                <li>On-time arrivals</li>
+                <li>Book again in one tap</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Pedicure</h3>
+              <p>Spa-level care at home—relax while we handle the details.</p>
+              <ul class="list">
+                <li>Comfort-focused</li>
+                <li>Simple rescheduling</li>
+                <li>Reliable professionals</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="how">
+        <div class="container">
+          <div class="section-head">
+            <h2>How it works</h2>
+            <p>Designed for busy Lagos professionals who want reliable, at-home beauty care.</p>
+          </div>
+
+          <ol class="steps">
+            <li class="step">
+              <span class="step-num">1</span>
+              <div class="step-body">
+                <h3>Choose your service</h3>
+                <p>Select hair, manicure, or pedicure—pick your preferred date and time.</p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step-num">2</span>
+              <div class="step-body">
+                <h3>Match with a trusted pro</h3>
+                <p>Browse profiles, ratings, and prices to book with confidence.</p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step-num">3</span>
+              <div class="step-body">
+                <h3>Relax at home</h3>
+                <p>Your professional arrives and delivers salon-quality care—right to your doorstep.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section" id="pros">
+        <div class="container">
+          <div class="two-col">
+            <div>
+              <h2>For professionals</h2>
+              <p class="lead">
+                If you’re a hairstylist or nail technician, HomeGlam helps you get discovered, stay booked, and grow.
+              </p>
+              <ul class="bullets">
+                <li>More visibility to ready-to-book clients</li>
+                <li>A structured booking flow (no more back-and-forth DMs)</li>
+                <li>Build trust with profiles, photos, and reviews</li>
+              </ul>
+              <div class="inline-actions">
+                <a class="button button-primary" href="#get-started">Sign Up as a Professional</a>
+                <a class="button button-ghost" href="#services">Explore services</a>
+              </div>
+            </div>
+
+            <aside class="panel" id="get-started" aria-label="Get started panel">
+              <h3>Get early access</h3>
+              <p>Join the waitlist and be first to know when HomeGlam launches in Lagos.</p>
+              <form class="form" action="#" method="post">
+                <label class="field">
+                  <span class="label">Email</span>
+                  <input type="email" name="email" placeholder="you@example.com" autocomplete="email" required />
+                </label>
+                <label class="field">
+                  <span class="label">I’m signing up as</span>
+                  <select name="role" required>
+                    <option value="" selected disabled>Select one</option>
+                    <option value="client">Client</option>
+                    <option value="pro">Beauty professional</option>
+                  </select>
+                </label>
+                <button class="button button-primary button-full" type="submit">Join waitlist</button>
+                <p class="fineprint">No spam. Just launch updates and early access.</p>
+              </form>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="brand-mark" aria-hidden="true">HG</span>
+          <span>HomeGlam</span>
+        </div>
+        <p class="footer-note">© <span id="year">2026</span> HomeGlam. Built for comfort-first self-care.</p>
+      </div>
+    </footer>
+
+    <script>
+      // Keep year current without build tooling.
+      document.getElementById("year").textContent = String(new Date().getFullYear());
+    </script>
+  </body>
+</html>
+
