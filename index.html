@@ -9,6 +9,31 @@
       content="Skip the Salon. Book trusted beauty professionals to your doorstep. Hair, manicure, and pedicure in the comfort of your home."
     />
     <link rel="stylesheet" href="./styles.css" />
+
+    <!-- Amplitude (Official script snippet) -->
+    <script src="https://cdn.amplitude.com/script/c1c4663dfc5b13fc4b04104006f3eb65.js"></script>
+    <script>
+      window.amplitude.add(window.sessionReplay.plugin({ sampleRate: 1 }));
+      window.amplitude.init("c1c4663dfc5b13fc4b04104006f3eb65", {
+        fetchRemoteConfig: true,
+        autocapture: {
+          attribution: true,
+          fileDownloads: true,
+          formInteractions: true,
+          pageViews: true,
+          sessions: true,
+          elementInteractions: true,
+          networkTracking: true,
+          webVitals: true,
+          frustrationInteractions: {
+            thrashedCursor: true,
+            errorClicks: true,
+            deadClicks: true,
+            rageClicks: true
+          }
+        }
+      });
+    </script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -360,8 +385,53 @@
     </footer>
 
     <script>
-      // Keep year current without build tooling.
-      document.getElementById("year").textContent = String(new Date().getFullYear());
+      // Attach click tracking for key CTAs once DOM is ready.
+      window.addEventListener("DOMContentLoaded", function () {
+        // header CTAs
+        var headerClient = document.querySelector(".header-cta .button-primary");
+        var headerPro = document.querySelector(".header-cta .button-ghost");
+
+        // hero CTAs
+        var heroClient = document.querySelector(".hero-actions .button-primary");
+        var heroPro = document.querySelector(".hero-actions .button-ghost");
+
+        function trackClick(ctaType, location) {
+          if (window.amplitude && typeof window.amplitude.logEvent === "function") {
+            window.amplitude.logEvent("cta_click", {
+              cta: ctaType,
+              location: location
+            });
+          }
+        }
+
+        if (headerClient) {
+          headerClient.addEventListener("click", function () {
+            trackClick("sign_up_client", "header");
+          });
+        }
+
+        if (headerPro) {
+          headerPro.addEventListener("click", function () {
+            trackClick("sign_up_professional", "header");
+          });
+        }
+
+        if (heroClient) {
+          heroClient.addEventListener("click", function () {
+            trackClick("sign_up_client", "hero");
+          });
+        }
+
+        if (heroPro) {
+          heroPro.addEventListener("click", function () {
+            trackClick("sign_up_professional", "hero");
+          });
+        }
+
+        // Keep year current without build tooling.
+        var yearEl = document.getElementById("year");
+        if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+      });
     </script>
   </body>
 </html>
